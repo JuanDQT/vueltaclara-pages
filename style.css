@@ -1,0 +1,31 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: Canvas;
+  color: CanvasText;
+  line-height: 1.65;
+}
+
+main {
+  max-inline-size: 41rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 5vw, 4rem);
+}
+
+h1 {
+  font-size: clamp(2.1rem, 6vw, 3.2rem);
+  line-height: 1.1;
+}
+
+section {
+  margin-block: 1.75rem;
+}
+
+nav {
+  border-block-start: 1px solid GrayText;
+  padding-block-start: 1rem;
+}
